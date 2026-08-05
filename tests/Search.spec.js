@@ -28,3 +28,7 @@ test ("2. Search without login - non existing product", async ({page})=>{
     //await expect(page.locator('[title="Show details for 14.1-inch Laptop"]')).toContainText(keyword);
     await expect(page.getByText("No products were found that matched your criteria.")).toBeVisible()
 })
+test("3. serach after login",({page})=>{
+    await page.goto("https://demowebshop.tricentis.com/")
+    const search = new Search(page)
+})
