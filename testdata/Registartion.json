@@ -1,8 +1,9 @@
-[{
-
-    "First_name" : "surya",
-    "Last_name" : "sundar",
-    "Email" : "suryassundar23test@gmail.com",
+[
+  {
+    "First_name": "surya",
+    "Last_name": "sundar",
+    "Email": "suryassundartest6+1786012403750@gmail.com",
     "Password": "suryaSS",
-    "PasswordC":"suryaSS"
-}]
+    "PasswordC": "suryaSS"
+  }
+]
