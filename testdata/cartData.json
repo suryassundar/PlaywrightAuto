@@ -1,0 +1,14 @@
+{
+  "laptop": {
+    "searchKeyword": "laptop",
+    "productName": "14.1-inch Laptop"
+  },
+  "computer": {
+    "searchKeyword": "computer",
+    "productName": "Build your own cheap computer"
+  },
+  "messages": {
+    "addedToCart": "The product has been added to your shopping cart",
+    "emptyCart": "Your Shopping Cart is empty!"
+  }
+}
